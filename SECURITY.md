@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please report security problems privately through the contact form at https://darkzmaj.eu/#contact, not in a public issue. Include the DarkPanel version, browser version, and steps to reproduce. You'll get a reply within a week.
+Please report security problems privately through the contact form at https://darkzmaj.com/#contact, not in a public issue. Include the DarkPanel version, browser version, and steps to reproduce. You'll get a reply within a week.
 
 ## Supported versions
 

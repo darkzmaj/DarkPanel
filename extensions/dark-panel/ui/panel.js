@@ -112,7 +112,7 @@ $('open-site-settings').addEventListener('click', () => {
   open(`chrome://settings/content/siteDetails?site=${encodeURIComponent(u.origin)}`);
 });
 $('open-shields').addEventListener('click', () => open('chrome://settings/shields'));
-$('contact').addEventListener('click', (e) => { e.preventDefault(); open('https://darkzmaj.eu/#contact'); });
+$('contact').addEventListener('click', (e) => { e.preventDefault(); open('https://darkzmaj.com/#contact'); });
 
 // --- Extensions -----------------------------------------------------------
 async function renderExtensions() {

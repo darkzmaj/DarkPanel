@@ -167,7 +167,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, and [RELEA
 
 ## Contact
 
-Questions, bug reports or ideas: [darkzmaj.eu](https://darkzmaj.eu/#contact). Security issues: see [SECURITY.md](SECURITY.md).
+Questions, bug reports or ideas: [darkzmaj.com](https://darkzmaj.com/#contact). Security issues: see [SECURITY.md](SECURITY.md).
 
 ## License
 

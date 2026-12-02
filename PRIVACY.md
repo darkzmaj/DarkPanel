@@ -20,4 +20,4 @@ DarkPanel collects nothing.
 | `cookies`, `browsingData` | The cookie count and Clear site data |
 | `management` | The Extensions tab (list, enable and disable) |
 
-The contact link opens darkzmaj.eu only when you click it.
+The contact link opens darkzmaj.com only when you click it.
